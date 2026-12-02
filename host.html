@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuiz Quest · Host</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/vendor/qrcode.js"></script>
+</head>
+<body>
+<div id="demoBanner" class="banner hidden" style="margin:12px">
+  <b>Mod demo:</b> Firebase belum disambung. Pemain hanya boleh masuk dari tab lain dalam pelayar ini. Lihat README untuk setup Firebase.
+</div>
+
+<!-- 1. SETUP -->
+<section id="sSetup" class="wrap">
+  <div class="logo">Kuiz<span>Quest</span> 🗺️</div>
+  <p class="muted">Muat naik fail kuiz (.json) yang dijana oleh skill, pilih tema peta, kemudian cipta bilik.</p>
+  <div id="resume" class="banner hidden" style="margin-bottom:12px"></div>
+  <div class="card col">
+    <div class="row">
+      <label class="btn ghost" style="cursor:pointer">📂 Pilih fail kuiz
+        <input id="file" type="file" accept=".json,application/json" hidden>
+      </label>
+      <button id="sample" class="btn ghost">Guna kuiz contoh</button>
+      <button id="togglePaste" class="btn ghost">Tampal JSON</button>
+    </div>
+    <textarea id="paste" class="hidden" placeholder='{"title": "...", "questions": [...]}'></textarea>
+    <button id="loadPaste" class="btn ghost hidden" style="align-self:flex-start">Muatkan JSON</button>
+    <div id="loadErr" class="err"></div>
+  </div>
+
+  <div id="cfg" class="card col hidden" style="margin-top:16px">
+    <h2 id="qTitle"></h2>
+    <div class="muted" id="qInfo"></div>
+    <div class="row">
+      <div class="col"><label>Tema peta</label><select id="theme"></select></div>
+      <div class="col"><label>Seed peta</label><div class="row"><input id="seed" type="number" style="width:130px"><button id="reroll" class="btn ghost" title="Peta baharu">🎲</button></div></div>
+      <div class="col"><label>Masa (minit)</label><input id="dur" type="number" min="1" max="60" style="width:90px"></div>
+    </div>
+    <div class="mapbox" style="height:340px"><canvas id="preview"></canvas></div>
+    <button id="create" class="btn big" style="align-self:flex-start">Cipta bilik ▶</button>
+  </div>
+</section>
+
+<!-- 2. LOBBY -->
+<section id="sLobby" class="wrap hidden">
+  <div class="card row" style="align-items:flex-start;gap:28px">
+    <div class="col grow">
+      <div class="muted">Buka <b id="joinUrl"></b></div>
+      <div class="muted">dan masukkan PIN:</div>
+      <div class="pin" id="pinBig"></div>
+      <div class="row" style="margin-top:12px">
+        <button id="start" class="btn big" disabled>Mula permainan</button>
+        <button id="cancel" class="btn ghost">Batal</button>
+      </div>
+    </div>
+    <div id="qr"></div>
+  </div>
+  <h2 style="margin-top:20px"><span id="nPlayers">0</span> pemain</h2>
+  <div class="chips" id="chips"></div>
+</section>
+
+<!-- 3. GAME -->
+<section id="sGame" class="hidden">
+  <div class="hostbar">
+    <div class="logo">Kuiz<span>Quest</span></div>
+    <div class="muted">PIN <b id="pinSmall"></b></div>
+    <div class="grow"></div>
+    <div class="timer" id="timer">0:00</div>
+    <button id="end" class="btn warn">Tamat</button>
+  </div>
+  <div class="hostgame">
+    <div class="mapbox"><canvas id="hostMap"></canvas></div>
+    <div class="card lb"><h3>🏆 Papan markah</h3><ol id="lb"></ol></div>
+  </div>
+</section>
+
+<!-- 4. RESULTS -->
+<section id="sResults" class="wrap hidden">
+  <h1 style="text-align:center">🎉 Keputusan</h1>
+  <div class="podium" id="podium"></div>
+  <div class="row" style="justify-content:center;margin-bottom:18px">
+    <button id="csv" class="btn">⬇️ Muat turun CSV</button>
+    <button id="again" class="btn ghost">🎲 Main lagi (peta baharu)</button>
+    <button id="newQuiz" class="btn ghost">Kuiz lain</button>
+    <button id="wipe" class="btn ghost">🗑️ Padam data bilik</button>
+  </div>
+  <div class="card" style="margin-bottom:16px"><h3>Analisis soalan</h3><p class="muted small">Soalan dengan peratus betul rendah ialah calon untuk diulang kaji di kelas.</p><div id="qstats"></div></div>
+  <div class="card"><h3>Semua pemain</h3><div id="allPlayers"></div></div>
+</section>
+
+<script type="module" src="js/host.js"></script>
+</body>
+</html>

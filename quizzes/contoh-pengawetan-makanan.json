@@ -1,0 +1,156 @@
+{
+  "title": "Asas Pengawetan Makanan",
+  "subject": "Food Preservation Technology",
+  "language": "ms",
+  "theme": "kilang",
+  "seed": 482913,
+  "durationSec": 480,
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "question": "Apakah tujuan utama proses blanching sebelum sayur dibekukan?",
+      "options": [
+        "Menambah kandungan vitamin C",
+        "Membunuh semua spora bakteria",
+        "Menyahaktifkan enzim yang merosakkan kualiti",
+        "Mengurangkan kandungan garam"
+      ],
+      "answer": 2,
+      "explanation": "Blanching menyahaktifkan enzim seperti peroksidase dan lipoksigenase yang menyebabkan perubahan warna, rasa dan tekstur semasa penyimpanan beku.",
+      "bloom": "understand",
+      "points": 100
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "question": "Aktiviti air (aw) minimum untuk kebanyakan bakteria patogen membiak ialah sekitar:",
+      "options": [
+        "0.99",
+        "0.60",
+        "0.75",
+        "0.91"
+      ],
+      "answer": 3,
+      "explanation": "Kebanyakan bakteria memerlukan aw sekitar 0.91 ke atas. Staphylococcus aureus ialah pengecualian dan boleh hidup hingga sekitar 0.86.",
+      "bloom": "remember",
+      "points": 100
+    },
+    {
+      "id": "q3",
+      "type": "tf",
+      "question": "Pempasteuran membunuh semua mikroorganisma termasuk spora dalam susu.",
+      "options": [
+        "Betul",
+        "Salah"
+      ],
+      "answer": 1,
+      "explanation": "Pempasteuran hanya memusnahkan patogen dan mengurangkan mikroorganisma perosak. Spora masih boleh bertahan, sebab itu susu pasteur perlu disejukkan.",
+      "bloom": "understand",
+      "points": 100
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "question": "Mikroorganisma sasaran utama dalam pengetinan makanan berasid rendah (pH > 4.6) ialah:",
+      "options": [
+        "Lactobacillus spp.",
+        "Salmonella spp.",
+        "Escherichia coli",
+        "Clostridium botulinum"
+      ],
+      "answer": 3,
+      "explanation": "Spora C. botulinum tahan haba dan boleh menghasilkan toksin dalam keadaan anaerobik berasid rendah, jadi proses 12D disasarkan kepadanya.",
+      "bloom": "remember",
+      "points": 100
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "question": "Nilai D121 = 0.2 min. Berapa masa diperlukan untuk proses 12D?",
+      "options": [
+        "2.4 min",
+        "0.2 min",
+        "12 min",
+        "1.2 min"
+      ],
+      "answer": 0,
+      "explanation": "Proses 12D = 12 × D = 12 × 0.2 = 2.4 min.",
+      "bloom": "apply",
+      "points": 100
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "question": "Kaedah pengeringan manakah paling sesuai untuk mengekalkan pigmen sensitif haba seperti antosianin?",
+      "options": [
+        "Penggorengan",
+        "Pengeringan ketuhar 105°C",
+        "Pengeringan sejuk beku (freeze drying)",
+        "Pengeringan matahari terbuka"
+      ],
+      "answer": 2,
+      "explanation": "Freeze drying menggunakan suhu rendah dan pemejalwapan, jadi degradasi termal pigmen dapat diminimumkan.",
+      "bloom": "analyze",
+      "points": 100
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "question": "Penambahan gula yang tinggi dalam jem mengawet makanan dengan merendahkan aktiviti air.",
+      "options": [
+        "Betul",
+        "Salah"
+      ],
+      "answer": 0,
+      "explanation": "Gula mengikat air bebas dan merendahkan aw, menyukarkan mikroorganisma membiak.",
+      "bloom": "understand",
+      "points": 100
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "question": "Nilai z merujuk kepada:",
+      "options": [
+        "Jumlah kesan letal sesuatu proses",
+        "Perubahan suhu untuk mengubah nilai D sebanyak 10 kali",
+        "Masa untuk membunuh 90% populasi pada suhu tetap",
+        "Suhu minimum pertumbuhan bakteria"
+      ],
+      "answer": 1,
+      "explanation": "Nilai z ialah perubahan suhu (°C) yang diperlukan untuk mengubah nilai D sebanyak satu kitaran log (10 kali).",
+      "bloom": "remember",
+      "points": 100
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "question": "Pembungkusan atmosfera terubah suai (MAP) untuk daging merah segar biasanya menggunakan O2 tinggi kerana:",
+      "options": [
+        "Mengekalkan warna merah oksimioglobin",
+        "Membunuh semua bakteria",
+        "Menggantikan keperluan penyejukan",
+        "Menurunkan pH daging"
+      ],
+      "answer": 0,
+      "explanation": "O2 tinggi mengekalkan oksimioglobin yang memberi warna merah cerah yang disukai pengguna. Penyejukan masih diperlukan.",
+      "bloom": "apply",
+      "points": 100
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "question": "Sebuah kilang mendapati jus buahnya rosak walaupun sudah dipasteur. pH jus ialah 3.8. Punca paling mungkin?",
+      "options": [
+        "Clostridium botulinum",
+        "Yis, kulat atau Alicyclobacillus",
+        "Listeria monocytogenes",
+        "Bacillus cereus"
+      ],
+      "answer": 1,
+      "explanation": "Pada pH 3.8, C. botulinum tidak membiak. Perosak biasa jus berasid ialah yis, kulat tahan haba dan Alicyclobacillus acidoterrestris.",
+      "bloom": "evaluate",
+      "points": 100
+    }
+  ]
+}

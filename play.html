@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#6c4cf1">
+<title>Kuiz Quest · Main</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- MASUK -->
+<section id="sJoin" class="center">
+  <div class="card col" style="width:100%;max-width:420px">
+    <div class="logo" style="text-align:center">Kuiz<span>Quest</span> 🗺️</div>
+    <div id="demoBanner" class="banner hidden">Mod demo: hanya berfungsi dalam pelayar yang sama dengan host.</div>
+    <label>PIN permainan</label>
+    <input id="pin" inputmode="numeric" maxlength="6" placeholder="123456" style="font-size:1.6rem;text-align:center;letter-spacing:.2em">
+    <label>Nama panggilan</label>
+    <input id="name" maxlength="16" placeholder="Contoh: Aina">
+    <label>Pilih avatar</label>
+    <div class="avgrid" id="avgrid"></div>
+    <div id="joinErr" class="err"></div>
+    <button id="join" class="btn big">Masuk ▶</button>
+  </div>
+</section>
+
+<!-- MENUNGGU -->
+<section id="sWait" class="center hidden">
+  <div class="card col" style="text-align:center;max-width:420px;width:100%">
+    <div style="font-size:4rem" id="waitAv"></div>
+    <h2 id="waitName"></h2>
+    <p class="muted" id="waitMsg">Anda sudah masuk! Tunggu pensyarah mulakan permainan...</p>
+    <p class="small muted"><span id="waitCount">0</span> pemain dalam bilik</p>
+  </div>
+</section>
+
+<!-- MAIN -->
+<section id="sPlay" class="hidden">
+  <canvas id="view"></canvas>
+  <div class="hud">
+    <span class="pill" id="hudTime">0:00</span>
+    <span class="pill" id="hudProg">0/0</span>
+    <span class="pill" id="hudScore">⭐ 0</span>
+  </div>
+  <div class="hint" id="hint">Seret jari (atau kekunci anak panah) untuk bergerak · Cari stesen bercahaya</div>
+  <div class="joy hidden" id="joy"><i></i></div>
+</section>
+
+<div class="overlay hidden" id="countdown"><div class="countdown" id="cdNum">3</div></div>
+
+<div class="overlay hidden" id="qModal">
+  <div class="modal">
+    <div class="muted small" id="qMeta"></div>
+    <div class="qtext" id="qText"></div>
+    <div class="opts" id="qOpts"></div>
+    <div id="qFb" class="fb hidden"></div>
+    <button id="qNext" class="btn hidden" style="margin-top:14px;width:100%">Teruskan meneroka ▶</button>
+  </div>
+</div>
+
+<div class="overlay hidden" id="doneModal">
+  <div class="modal" style="text-align:center">
+    <div style="font-size:3.5rem" id="doneIcon">🏁</div>
+    <h2 id="doneTitle"></h2>
+    <p id="doneMsg"></p>
+    <div style="font-size:2.4rem;font-weight:800;color:var(--pri)" id="doneScore"></div>
+    <p class="muted" id="doneRank"></p>
+  </div>
+</div>
+
+<script type="module" src="js/play.js"></script>
+</body>
+</html>

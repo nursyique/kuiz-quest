@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kuiz Quest</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<section class="center">
+  <div class="card col" style="max-width:440px;width:100%;text-align:center">
+    <div class="logo" style="font-size:2.4rem">Kuiz<span>Quest</span> 🗺️</div>
+    <p class="muted">Kuiz jelajah peta secara live. Pelajar gerakkan avatar, cari stesen soalan, kumpul mata.</p>
+    <a class="btn big" href="play.html" id="playLink">Saya pelajar: Masuk permainan</a>
+    <a class="btn ghost" href="host.html" id="hostLink">Saya pensyarah: Host permainan</a>
+  </div>
+</section>
+<script>
+  if (location.search.includes('demo')) { playLink.href += '?demo'; hostLink.href += '?demo'; }
+</script>
+</body>
+</html>
