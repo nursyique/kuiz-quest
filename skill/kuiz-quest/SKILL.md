@@ -25,9 +25,11 @@ Tugas skill ini: hasilkan **satu fail `.json`** yang Kynn muat naik di halaman h
    - Tema: default "auto" (dipilih ikut topik, lihat jadual tema)
 3. **Tulis soalan** ikut piawaian di bawah.
 4. **Simpan** sebagai `kuiz-<slug-topik>-<YYYYMMDD>.json` dalam direktori kerja.
-5. **Sahkan** dengan skrip (tukar laluan ikut lokasi skill):
+5. **Sahkan** dengan skrip validator dari repo (muat turun jika belum ada dalam direktori kerja):
    ```bash
-   python <skill-dir>/scripts/validate_quiz.py kuiz-xxx.json --new-map --balance
+   [ -f validate_quiz.py ] || curl -fsSL https://raw.githubusercontent.com/nursyique/kuiz-quest/main/skill/kuiz-quest/scripts/validate_quiz.py -o validate_quiz.py \
+     || (git clone -q --depth 1 https://github.com/nursyique/kuiz-quest /tmp/kq && cp /tmp/kq/skill/kuiz-quest/scripts/validate_quiz.py .)
+   python3 validate_quiz.py kuiz-xxx.json --new-map --balance
    ```
    `--new-map` beri seed baharu (peta berbeza), `--balance` agih jawapan betul rata antara A-D. Baiki semua RALAT. Baiki AMARAN yang munasabah (contoh jawapan betul paling panjang) dan jalankan semula.
 6. **Hantar fail** kepada Kynn (SendUserFile) dengan ringkasan 3 baris: bilangan soalan, tema + seed, agihan Bloom. Ingatkan: buka halaman host, tekan "Pilih fail kuiz". Jangan senaraikan semua soalan dalam balasan kecuali diminta.
