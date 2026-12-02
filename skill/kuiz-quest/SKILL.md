@@ -7,8 +7,8 @@ description: Jana kuiz permainan jelajah peta (Kuiz Quest) sebagai fail JSON den
 
 Kuiz Quest ialah game kuiz live gaya ZEP QUIZ milik Kynn. Pelajar gerakkan avatar atas peta, cari stesen soalan, jawab untuk kumpul mata. Game engine sudah dihoskan di:
 
-- Host (pensyarah): {{HOST_URL}}
-- Repo: {{REPO_URL}}
+- Host (pensyarah): https://nursyique.github.io/kuiz-quest/host.html
+- Repo: https://github.com/nursyique/kuiz-quest
 
 Tugas skill ini: hasilkan **satu fail `.json`** yang Kynn muat naik di halaman host. Peta dijana daripada `theme` + `seed`, jadi seed baharu = peta baharu.
 
